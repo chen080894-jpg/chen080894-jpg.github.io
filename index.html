@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陳思卉｜作品集</title>
+<meta name="description" content="陳思卉的作品集：長庚大學資訊管理學系，課程與畢業專題作品。">
+<style>
+  :root{
+    --bg:#FBF8F3; --paper:#FFFFFF; --ink:#3B2A1A; --ink-soft:#705C40;
+    --tan:#EAD6B8; --tan-deep:#BCA37F; --brown:#58341C; --line:#E7DCCB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:700;letter-spacing:.08em;color:var(--brown);text-decoration:none}
+  nav ul{display:flex;gap:28px;list-style:none}
+  nav ul a{text-decoration:none;color:var(--ink-soft);font-size:15px}
+  nav ul a:hover{color:var(--brown)}
+
+  /* hero */
+  .hero{padding:96px 0 80px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:40px;width:420px;height:420px;border-radius:50%;
+       border:2px solid var(--tan);box-shadow:0 0 0 28px var(--bg),0 0 0 30px var(--tan),0 0 0 58px var(--bg),0 0 0 60px var(--tan);z-index:-1}
+  .eyebrow{display:inline-block;background:var(--tan);color:var(--brown);padding:4px 14px;border-radius:999px;font-size:14px;margin-bottom:20px}
+  .hero h1{font-size:clamp(40px,7vw,72px);line-height:1.15;color:var(--brown);font-weight:700;letter-spacing:.04em}
+  .hero p.lead{margin-top:20px;max-width:560px;color:var(--ink-soft);font-size:18px}
+  .hero .cta{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-main{background:var(--brown);color:#fff}
+  .btn-sub{border:1.5px solid var(--tan-deep);color:var(--brown)}
+
+  /* sections */
+  section{padding:72px 0}
+  .sec-title{display:flex;align-items:baseline;gap:14px;margin-bottom:36px}
+  .sec-title h2{font-size:32px;color:var(--brown);letter-spacing:.06em}
+  .sec-title span{color:var(--tan-deep);font-size:14px;letter-spacing:.2em}
+
+  /* projects */
+  .projects{display:grid;gap:28px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:32px;display:grid;
+        grid-template-columns:120px 1fr;gap:28px;box-shadow:0 6px 24px rgba(88,52,28,.05)}
+  .card .num{font-size:56px;font-weight:700;color:var(--tan);line-height:1}
+  .card h3{font-size:24px;color:var(--brown)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+  .tag{background:#F4EBDD;color:var(--ink-soft);font-size:13px;padding:3px 12px;border-radius:999px}
+  .tag.award{background:var(--brown);color:#fff}
+  .card p{color:var(--ink-soft)}
+  .role{margin-top:16px;background:#FAF4EA;border-radius:12px;padding:14px 18px}
+  .role b{color:var(--brown);display:block;margin-bottom:4px;font-size:14px;letter-spacing:.06em}
+  .role ul{padding-left:20px;color:var(--ink)}
+  .todo{color:#B0602B;font-style:normal}
+  .links{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+  .links a{font-size:14px;padding:8px 16px;border-radius:8px;text-decoration:none;border:1.5px solid var(--tan-deep);color:var(--brown)}
+  .links a.primary{background:var(--brown);border-color:var(--brown);color:#fff}
+
+  /* contact */
+  .contact{background:var(--brown);color:#fff;border-radius:24px;padding:48px;text-align:center}
+  .contact h2{font-size:30px;letter-spacing:.06em}
+  .contact p{opacity:.85;margin:10px 0 24px}
+  .contact a{display:inline-block;background:#fff;color:var(--brown);padding:12px 28px;border-radius:10px;text-decoration:none;font-weight:600}
+  footer{text-align:center;color:var(--tan-deep);font-size:13px;padding:40px 0}
+
+  @media (max-width:720px){
+    nav ul{gap:16px}
+    .hero{padding:64px 0 56px}
+    .hero::after{width:260px;height:260px;right:-140px}
+    .card{grid-template-columns:1fr;gap:8px;padding:24px}
+    .card .num{font-size:40px}
+    .contact{padding:36px 20px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">陳思卉</a>
+    <ul>
+      <li><a href="#about">關於</a></li>
+      <li><a href="#works">作品</a></li>
+      <li><a href="#contact">聯絡</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">長庚大學 資訊管理學系</span>
+    <h1>陳思卉<br>Portfolio</h1>
+    <p class="lead">從系統分析、資料庫設計到網站實作上線，這裡整理了我參與的課程與畢業專題作品，以及我在每個專案中負責的部分。</p>
+    <div class="cta">
+      <a href="#works" class="btn btn-main">看作品</a>
+      <a href="#contact" class="btn btn-sub">聯絡我</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-title"><h2>關於</h2><span>ABOUT</span></div>
+    <p style="max-width:720px;color:var(--ink-soft);font-size:17px">
+      我是長庚大學資訊管理學系的學生。三個作品分別涵蓋三個面向：<b style="color:var(--brown)">實際上線的網路平台</b>、<b style="color:var(--brown)">關聯式資料庫設計</b>，以及<b style="color:var(--brown)">以 UML 進行系統分析</b>。
+      <span class="todo">（可以在這裡補一兩句自我介紹，例如想往哪個方向發展。）</span>
+    </p>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-title"><h2>作品</h2><span>WORKS</span></div>
+    <div class="projects">
+
+      <article class="card">
+        <div class="num">01</div>
+        <div>
+          <h3>易手交錢，二手交貨｜校園二手交易平台</h3>
+          <div class="meta">
+            <span class="tag">畢業專題</span><span class="tag">Firebase</span><span class="tag">Gemini API</span><span class="tag">Cloud Vision</span>
+            <span class="tag award">第 30 屆大專校院資訊應用服務創新競賽 佳作</span>
+          </div>
+          <p>專為大學生設計的校園二手交易平台，已實際上線讓同學使用。平台用 AI 自動審核上架的文字與圖片，在私訊中偵測詐騙話術，並以「取貨碼」確認校內面交完成，同時把每筆交易換算成減少的碳排放，呈現永續效益。</p>
+          <div class="role">
+            <b>本人負責</b>
+            <ul><li class="todo">（請填入你在這個專題負責的部分）</li></ul>
+          </div>
+          <div class="links">
+            <a class="primary" href="works/campus-marketplace.pdf" target="_blank" rel="noopener">專題簡報 (PDF)</a>
+            <a href="https://test58-a3fef.web.app" target="_blank" rel="noopener">實際網站</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">02</div>
+        <div>
+          <h3>臺鐵資料庫設計</h3>
+          <div class="meta">
+            <span class="tag">4 人小組課程專題</span><span class="tag">MS Access</span><span class="tag">ERD</span><span class="tag">正規化</span>
+          </div>
+          <p>以臺鐵訂票情境設計關聯式資料庫，包含車站、軌道、列車、時刻表、車廂、乘客與訂票共 10 張資料表。從需求分析、ERD 和關聯架構圖，一路做到函數依賴分析，最後在 MS Access 實作資料表與查詢。</p>
+          <div class="role">
+            <b>本人負責</b>
+            <ul>
+              <li>資料字典：定義各資料表的欄位、資料型態、主鍵／外鍵與必填規則</li>
+              <li>資料表資料工作表檢視、資料表設計檢視（含欄位驗證規則）</li>
+              <li>上台發表</li>
+            </ul>
+          </div>
+          <div class="links">
+            <a class="primary" href="works/railway-db.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">03</div>
+        <div>
+          <h3>AI 學生求職系統｜系統分析</h3>
+          <div class="meta">
+            <span class="tag">5 人小組課程專題</span><span class="tag">UML</span><span class="tag">使用案例圖</span><span class="tag">活動圖</span>
+          </div>
+          <p>分析一套讓學生、企業 HR 與 IT 端協作的 AI 求職媒合系統。以「建立與更新履歷」和「面試篩選」兩個核心使用案例，整理主流程、替代流程、高風險情境與活動圖，並檢查各圖之間的一致性與可追溯性。</p>
+          <div class="role">
+            <b>本人負責</b>
+            <ul>
+              <li>整體使用案例圖：界定學生、企業與 IT 端三種角色，以及各角色與功能之間的 include／extend 關係</li>
+              <li>上台發表</li>
+            </ul>
+          </div>
+          <div class="links">
+            <a class="primary" href="works/ai-job-system.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>聯絡我</h2>
+      <p>歡迎來信討論作品或實習機會</p>
+      <a href="mailto:your-email@example.com">your-email@example.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 陳思卉</footer>
+
+</body>
+</html>
