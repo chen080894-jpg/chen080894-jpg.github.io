@@ -108,7 +108,7 @@
   <div class="wrap">
     <div class="sec-title"><h2>關於</h2><span>ABOUT</span></div>
     <p style="max-width:720px;color:var(--ink-soft);font-size:17px">
-      我是長庚大學資訊管理學系的學生。三個作品分別涵蓋三個面向：<b style="color:var(--brown)">實際上線的網路平台</b>、<b style="color:var(--brown)">關聯式資料庫設計</b>，以及<b style="color:var(--brown)">以 UML 進行系統分析</b>。
+      我是長庚大學資訊管理學系的學生。這裡的五個作品涵蓋<b style="color:var(--brown)">實際上線的網路平台</b>、<b style="color:var(--brown)">系統分析</b>、<b style="color:var(--brown)">資料庫設計</b>、<b style="color:var(--brown)">物聯網實作</b>和<b style="color:var(--brown)">產業分析</b>。
       <span class="todo">（可以在這裡補一兩句自我介紹，例如想往哪個方向發展。）</span>
     </p>
   </div>
@@ -124,13 +124,18 @@
         <div>
           <h3>易手交錢，二手交貨｜校園二手交易平台</h3>
           <div class="meta">
-            <span class="tag">畢業專題</span><span class="tag">Firebase</span><span class="tag">Gemini API</span><span class="tag">Cloud Vision</span>
+            <span class="tag">5 人小組畢業專題</span><span class="tag">擔任組長</span><span class="tag">Firebase</span><span class="tag">Gemini API</span><span class="tag">Cloud Vision</span>
             <span class="tag award">第 30 屆大專校院資訊應用服務創新競賽 佳作</span>
           </div>
           <p>專為大學生設計的校園二手交易平台，已實際上線讓同學使用。平台用 AI 自動審核上架的文字與圖片，在私訊中偵測詐騙話術，並以「取貨碼」確認校內面交完成，同時把每筆交易換算成減少的碳排放，呈現永續效益。</p>
           <div class="role">
             <b>本人負責</b>
-            <ul><li class="todo">（請填入你在這個專題負責的部分）</li></ul>
+            <ul>
+              <li>訊息通知</li>
+              <li>交易流程設計</li>
+              <li>小功能改善</li>
+              <li>數據分析</li>
+            </ul>
           </div>
           <div class="links">
             <a class="primary" href="works/campus-marketplace.pdf" target="_blank" rel="noopener">專題簡報 (PDF)</a>
@@ -168,16 +173,60 @@
           <div class="meta">
             <span class="tag">5 人小組課程專題</span><span class="tag">UML</span><span class="tag">使用案例圖</span><span class="tag">活動圖</span>
           </div>
-          <p>分析一套讓學生、企業 HR 與 IT 端協作的 AI 求職媒合系統。以「建立與更新履歷」和「面試篩選」兩個核心使用案例，整理主流程、替代流程、高風險情境與活動圖，並檢查各圖之間的一致性與可追溯性。</p>
+          <p>分析一套讓學生、企業 HR 與 IT 端協作的 AI 求職媒合系統。第一次報告以 5W1H 做需求分析、MoSCoW 功能排序、甘特圖與 TELOS 可行性分析；第二次報告以「建立與更新履歷」和「面試篩選」兩個核心使用案例，整理主流程、替代流程、高風險情境與活動圖，並檢查各圖之間的一致性與可追溯性。</p>
           <div class="role">
             <b>本人負責</b>
             <ul>
-              <li>整體使用案例圖：界定學生、企業與 IT 端三種角色，以及各角色與功能之間的 include／extend 關係</li>
+              <li>第一次報告｜Where：使用情境與場域、資料來源、權限規範、隱私保護與法規遵循（個資法）</li>
+              <li>第二次報告｜整體使用案例圖：界定學生、企業 HR 與 IT 端三種角色，以及各角色與功能之間的關係</li>
               <li>上台發表</li>
             </ul>
           </div>
           <div class="links">
             <a class="primary" href="works/ai-job-system.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">04</div>
+        <div>
+          <h3>防曬監測助手｜物聯網實作</h3>
+          <div class="meta">
+            <span class="tag">2 人小組課程專題</span><span class="tag">Arduino</span><span class="tag">MIT App Inventor</span><span class="tag">藍牙</span>
+          </div>
+          <p>用光感測器監測陽光強度的物聯網裝置。光敏值超過 620 時，RGB LED 會變色並由蜂鳴器播放提醒；手機 App 透過藍牙即時顯示光照數值與曝曬狀態，並可遠端開關風扇降溫。</p>
+          <div class="role">
+            <b>本人負責</b>
+            <ul>
+              <li>Arduino 程式：感測器讀值、RGB LED 與蜂鳴器警示、藍牙指令控制風扇</li>
+              <li>電路圖、Demo 影片</li>
+              <li>上台發表</li>
+            </ul>
+          </div>
+          <div class="links">
+            <a class="primary" href="works/sun-monitor.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="num">05</div>
+        <div>
+          <h3>嘉里大榮 vs. 全台物流｜物流與供應鏈管理</h3>
+          <div class="meta">
+            <span class="tag">5 人小組期中報告</span><span class="tag">產業分析</span><span class="tag">競爭比較</span>
+          </div>
+          <p>比較兩家台灣物流公司的經營定位、主要服務、競爭優勢、主要客戶與資訊科技應用（TMS、WMS、RFID、AI 等），並分別提出企業建議：嘉里大榮拓展零售與日配市場，全台物流導入大數據與 AI 派車。</p>
+          <div class="role">
+            <b>本人負責</b>
+            <ul>
+              <li>競爭優勢、主要客戶分析</li>
+              <li>上台發表</li>
+            </ul>
+          </div>
+          <div class="links">
+            <a class="primary" href="works/logistics-report.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
           </div>
         </div>
       </article>
