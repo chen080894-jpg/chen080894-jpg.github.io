@@ -62,6 +62,12 @@
   .links a{font-size:14px;padding:8px 16px;border-radius:8px;text-decoration:none;border:1.5px solid var(--tan-deep);color:var(--brown)}
   .links a.primary{background:var(--brown);border-color:var(--brown);color:#fff}
 
+  .card{grid-template-columns:80px 1fr 360px}
+  .thumb{display:block;align-self:start;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .15s}
+  .thumb:hover{transform:translateY(-2px)}
+  .thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+  @media (max-width:900px){ .card{grid-template-columns:1fr} .thumb{order:-1} }
+
   /* contact */
   .contact{background:var(--brown);color:#fff;border-radius:24px;padding:48px;text-align:center}
   .contact h2{font-size:30px;letter-spacing:.06em}
@@ -125,7 +131,7 @@
           <h3>易手交錢，二手交貨｜校園二手交易平台</h3>
           <div class="meta">
             <span class="tag">5 人小組畢業專題</span><span class="tag">擔任組長</span><span class="tag">Firebase</span><span class="tag">Gemini API</span><span class="tag">Cloud Vision</span>
-            <span class="tag award">第 30 屆大專校院資訊應用服務創新競賽 佳作</span>
+            <span class="tag award">第 31 屆大專校院資訊應用服務創新競賽 佳作</span>
           </div>
           <p>專為大學生設計的校園二手交易平台，已實際上線讓同學使用。平台用 AI 自動審核上架的文字與圖片，在私訊中偵測詐騙話術，並以「取貨碼」確認校內面交完成，同時把每筆交易換算成減少的碳排放，呈現永續效益。</p>
           <div class="role">
@@ -138,10 +144,12 @@
             </ul>
           </div>
           <div class="links">
-            <a class="primary" href="works/campus-marketplace.pdf" target="_blank" rel="noopener">專題簡報 (PDF)</a>
+            <a class="primary" href="works/campus-marketplace.pdf" target="_blank" rel="noopener">專題簡介 (PDF)</a>
+            <a href="works/campus-marketplace-full.pdf" target="_blank" rel="noopener">完整報告 (PDF)</a>
             <a href="https://test58-a3fef.web.app" target="_blank" rel="noopener">實際網站</a>
           </div>
         </div>
+        <a class="thumb" href="works/campus-marketplace-full.pdf" target="_blank" rel="noopener"><img src="img/campus-marketplace.jpg?v=2" alt="交易成果與校園交易偏好：累積上架 143 件、訂單 110 筆、完成交易 86 筆" loading="lazy"></a>
       </article>
 
       <article class="card">
@@ -161,9 +169,11 @@
             </ul>
           </div>
           <div class="links">
-            <a class="primary" href="works/railway-db.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+            <a class="primary" href="works/railway-db-intro.pdf" target="_blank" rel="noopener">專題簡介 (PDF)</a>
+            <a href="works/railway-db.pdf" target="_blank" rel="noopener">完整報告 (PDF)</a>
           </div>
         </div>
+        <a class="thumb" href="works/railway-db-intro.pdf" target="_blank" rel="noopener"><img src="img/railway-db.jpg" alt="臺鐵資料庫 ERD 模型" loading="lazy"></a>
       </article>
 
       <article class="card">
@@ -183,9 +193,11 @@
             </ul>
           </div>
           <div class="links">
-            <a class="primary" href="works/ai-job-system.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+            <a class="primary" href="works/ai-job-system-intro.pdf" target="_blank" rel="noopener">專題簡介 (PDF)</a>
+            <a href="works/ai-job-system.pdf" target="_blank" rel="noopener">完整報告 (PDF)</a>
           </div>
         </div>
+        <a class="thumb" href="works/ai-job-system-intro.pdf" target="_blank" rel="noopener"><img src="img/ai-job-system.jpg" alt="AI 學生求職系統整體使用案例圖" loading="lazy"></a>
       </article>
 
       <article class="card">
@@ -205,9 +217,11 @@
             </ul>
           </div>
           <div class="links">
-            <a class="primary" href="works/sun-monitor.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+            <a class="primary" href="works/sun-monitor-intro.pdf" target="_blank" rel="noopener">專題簡介 (PDF)</a>
+            <a href="works/sun-monitor.pdf" target="_blank" rel="noopener">完整報告 (PDF)</a>
           </div>
         </div>
+        <a class="thumb" href="works/sun-monitor-intro.pdf" target="_blank" rel="noopener"><img src="img/sun-monitor.jpg" alt="防曬監測助手 Fritzing 電路圖" loading="lazy"></a>
       </article>
 
       <article class="card">
@@ -226,9 +240,11 @@
             </ul>
           </div>
           <div class="links">
-            <a class="primary" href="works/logistics-report.pdf" target="_blank" rel="noopener">報告 (PDF)</a>
+            <a class="primary" href="works/logistics-report-intro.pdf" target="_blank" rel="noopener">專題簡介 (PDF)</a>
+            <a href="works/logistics-report.pdf" target="_blank" rel="noopener">完整報告 (PDF)</a>
           </div>
         </div>
+        <a class="thumb" href="works/logistics-report-intro.pdf" target="_blank" rel="noopener"><img src="img/logistics-report.jpg" alt="物流與供應鏈管理期中報告封面" loading="lazy"></a>
       </article>
 
     </div>
